@@ -1,0 +1,3 @@
+User: student | Event: Successful Login
+User: unknown | Event: Failed Login
+User: admin | Event: Failed Login

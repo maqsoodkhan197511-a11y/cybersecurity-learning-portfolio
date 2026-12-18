@@ -1,0 +1,32 @@
+=============================================
+       CYBER SECURITY ASSESSMENT REPORT
+=============================================
+Report ID: LAB-001
+Assessment Date: 16 December 2026
+Prepared By: Cyber Security Student
+---------------------------------------------
+ASSESSMENT SCOPE
+Target: 127.0.0.1
+Tool: Nmap 7.99
+TCP Ports Checked: 20
+---------------------------------------------
+SECURITY FINDINGS
+Open Ports: 0
+Closed Ports: 20
+Host Status: UP
+---------------------------------------------
+RISK CLASSIFICATION
+Informational
+---------------------------------------------
+RECOMMENDATIONS
+1. Continue security monitoring.
+2. Review system configuration.
+3. Perform authorized periodic checks.
+---------------------------------------------
+CONCLUSION
+No vulnerability was identified by this
+basic 20-port localhost assessment.
+This is not a complete security audit.
+=============================================
+       END OF SECURITY REPORT
+=============================================

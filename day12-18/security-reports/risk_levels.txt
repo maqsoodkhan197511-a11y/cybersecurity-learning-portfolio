@@ -1,0 +1,21 @@
+===== CYBER SECURITY RISK CLASSIFICATION =====
+
+CRITICAL:
+Confirmed severe compromise or major impact.
+
+HIGH:
+Serious weakness with significant potential impact.
+
+MEDIUM:
+Moderate security concern requiring investigation.
+
+LOW:
+Minor issue with limited potential impact.
+
+INFORMATIONAL:
+Observation that does not indicate a confirmed vulnerability.
+
+IMPORTANT:
+Risk levels must be supported by evidence.
+
+===== END OF CLASSIFICATION =====

@@ -1,0 +1,7 @@
+2026-12-17 09:00 | User: student | Event: Successful Login
+2026-12-17 09:05 | User: unknown | Event: Failed Login
+2026-12-17 09:06 | User: unknown | Event: Failed Login
+2026-12-17 09:07 | User: unknown | Event: Failed Login
+2026-12-17 09:10 | User: admin | Event: Failed Login
+2026-12-17 09:15 | User: student | Event: Successful Login
+2026-12-17 09:20 | User: test | Event: Failed Login

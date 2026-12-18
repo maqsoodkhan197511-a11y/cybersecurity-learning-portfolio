@@ -1,0 +1,34 @@
+DAY 10 - DNS SERVICE SECURITY ASSESSMENT
+
+1. TARGET INFORMATION
+Target IP: 127.0.0.1
+Device: Own Android phone
+Assessment Type: Basic Vulnerability Assessment
+
+2. SCAN FINDINGS
+Port: 53/tcp
+State: Open
+Service: DNS (domain)
+Detected Software: dnsmasq 2.89
+Detection Method: Nmap Service Detection (-sV)
+
+3. UDP SCAN
+Result: Not completed
+Reason: Android Termux requires root privileges for this UDP scan.
+
+4. SECURITY ASSESSMENT
+Finding: DNS service detected on localhost TCP port 53.
+Risk Level: Undetermined
+Confirmed Vulnerability: None established.
+
+5. RECOMMENDATIONS
+- Keep the Android operating system updated.
+- Verify that only required network services are running.
+- Avoid exposing unnecessary services to external networks.
+- Investigate service configuration if further assessment is needed.
+
+6. CONCLUSION
+An open DNS port does not automatically indicate a security vulnerability.
+Further evidence is required before assigning a risk level.
+
+Report Status: Preliminary
