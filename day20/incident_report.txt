@@ -1,0 +1,34 @@
+DAY 20 - SECURITY INCIDENT REPORT
+
+Project: Cybersecurity Learning Portfolio
+Investigation: Login Failure Analysis
+Date: 19 December 2026
+
+1. SUMMARY
+Total log records analyzed: 8
+Successful logins: 3
+Failed logins: 5
+
+2. FINDINGS
+admin: 3 failed attempts
+unknown: 1 failed attempt
+root: 1 failed attempt
+
+3. SECURITY ALERT
+The username admin generated 3 failed login attempts.
+
+4. RISK ASSESSMENT
+Priority: Medium
+Reason: Repeated failed login attempts require further review.
+
+5. RECOMMENDATIONS
+- Review login timestamps.
+- Verify the source of login attempts.
+- Check whether activity was authorized.
+- Escalate confirmed suspicious activity.
+
+6. CONCLUSION
+Automated Python log analysis completed successfully.
+This was a controlled local learning exercise.
+
+Prepared by: MAQSOOD KHAN
