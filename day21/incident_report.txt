@@ -1,0 +1,48 @@
+DAY 21 - SECURITY INCIDENT REPORT
+
+Project: Cybersecurity Learning Portfolio
+Investigation: Login Failure Analysis
+
+1. SUMMARY
+
+Total log records: 8
+Successful logins: 3
+Failed logins: 5
+
+2. SUSPICIOUS ACTIVITY
+
+Account: admin
+Failed attempts: 3
+Source IP: 192.168.1.20
+
+3. OTHER IP ACTIVITY
+
+192.168.1.30 - 1 failed attempt
+192.168.1.40 - 1 failed attempt
+
+4. ANALYST OBSERVATION
+
+Repeated failed login attempts were
+identified for the admin account.
+
+5. RECOMMENDATION
+
+Review authentication records.
+Verify whether activity was authorized.
+Monitor repeated login failures.
+Follow approved incident response procedures.
+
+6. PRIORITY
+
+Medium - Requires further investigation.
+
+7. CONCLUSION
+
+Automated Python log analysis successfully
+identified repeated failed login attempts.
+
+This was a controlled educational lab exercise.
+No real security breach was established.
+
+Prepared by: MAQSOOD KHAN
+Training Day: 21
