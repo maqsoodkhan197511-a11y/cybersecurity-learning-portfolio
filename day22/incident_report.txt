@@ -1,0 +1,39 @@
+DAY 22 - SECURITY EVENT CORRELATION REPORT
+
+Project: Cybersecurity Learning Portfolio
+
+1. TOTAL EVENTS
+8 sample security events.
+
+2. IDENTIFIED ACTIVITY
+Username: admin
+Source IP: 192.168.1.20
+Failed logins: 3
+Successful logins: 1
+
+3. CORRELATION RESULT
+Three failed login attempts were followed
+by one successful login using the same
+username and source IP.
+
+4. ANALYST FINDING
+Suspicious authentication pattern detected.
+
+5. PRIORITY
+Medium - Further investigation required.
+
+6. RECOMMENDATION
+Review authentication records.
+Verify whether successful login was authorized.
+Monitor additional login activity.
+
+7. CONCLUSION
+Python event correlation successfully
+identified a suspicious login sequence.
+
+Educational lab exercise only.
+No real security breach was established.
+
+Prepared by: MAQSOOD KHAN
+Training Day: 22
+
