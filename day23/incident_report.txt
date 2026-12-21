@@ -1,0 +1,37 @@
+DAY 23 - SECURITY SEVERITY CLASSIFICATION REPORT
+
+Project: Cybersecurity Learning Portfolio
+
+1. TOTAL EVENTS
+8 sample security events.
+
+2. CLASSIFICATION RESULTS
+LOW: 2
+MEDIUM: 3
+HIGH: 2
+CRITICAL: 1
+
+3. ANALYSIS
+Events were classified using Python
+based on their sample log severity labels.
+
+4. PRIORITY OBSERVATION
+One event was labelled CRITICAL.
+Further investigation would be required
+in a real security environment.
+
+5. TOOLS
+Android Termux
+Python
+Linux
+
+6. CONCLUSION
+Python successfully classified
+all 8 sample security events.
+
+Educational lab exercise only.
+No real security breach was established.
+
+Prepared by: MAQSOOD KHAN
+Training Day: 23
+

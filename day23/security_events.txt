@@ -1,0 +1,8 @@
+2026-12-21 08:10:00 INFO user=maqsood ip=192.168.1.10 event=normal_login
+2026-12-21 08:15:00 WARNING user=guest ip=192.168.1.30 event=failed_login
+2026-12-21 08:20:00 WARNING user=admin ip=192.168.1.20 event=multiple_failed_logins
+2026-12-21 08:25:00 ERROR user=admin ip=192.168.1.20 event=unauthorized_access_attempt
+2026-12-21 08:30:00 CRITICAL user=root ip=192.168.1.40 event=critical_security_alert
+2026-12-21 08:35:00 INFO user=maqsood ip=192.168.1.10 event=normal_logout
+2026-12-21 08:40:00 WARNING user=guest ip=192.168.1.30 event=suspicious_activity
+2026-12-21 08:45:00 ERROR user=admin ip=192.168.1.20 event=account_lockout
