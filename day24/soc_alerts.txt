@@ -1,0 +1,8 @@
+2026-12-22 08:10:00 LOW user=maqsood event=normal_login source=known_device
+2026-12-22 08:15:00 MEDIUM user=guest event=failed_login source=unknown_device
+2026-12-22 08:20:00 HIGH user=admin event=repeated_failed_logins source=192.168.1.20
+2026-12-22 08:25:00 CRITICAL user=root event=privileged_access_alert source=192.168.1.40
+2026-12-22 08:30:00 MEDIUM user=maqsood event=unusual_login_time source=known_device
+2026-12-22 08:35:00 LOW user=maqsood event=normal_logout source=known_device
+2026-12-22 08:40:00 HIGH user=guest event=account_lockout source=192.168.1.30
+2026-12-22 08:45:00 MEDIUM user=admin event=failed_login source=192.168.1.20
