@@ -1,0 +1,34 @@
+DAY 25 - SOC INCIDENT RESPONSE REPORT
+
+Prepared by: MAQSOOD KHAN
+Date: 22 December 2026
+
+Total Events: 8
+
+INFO Events: 3
+WARNING Events: 2
+HIGH Events: 2
+CRITICAL Events: 1
+
+KEY FINDINGS:
+
+1. Multiple failed login attempts detected.
+2. Suspicious admin access pattern identified.
+3. Unauthorized root privilege attempt flagged.
+4. Normal user activity also recorded.
+
+RESPONSE ACTIONS:
+
+INFO: Record activity.
+WARNING: Monitor and review.
+HIGH: Investigate and escalate.
+CRITICAL: Immediate escalation required.
+
+Overall Assessment: HIGH PRIORITY
+
+Note:
+This is an educational exercise using sample
+security logs. No real security breach is confirmed.
+
+Prepared by: MAQSOOD KHAN
+SOC Analyst Learning Portfolio

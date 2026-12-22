@@ -1,0 +1,8 @@
+2026-12-22 09:00:00 INFO user=maqsood event=normal_login source=known_device
+2026-12-22 09:05:00 WARNING user=guest event=multiple_failed_logins source=192.168.1.30
+2026-12-22 09:10:00 HIGH user=admin event=suspicious_access_attempt source=192.168.1.20
+2026-12-22 09:15:00 CRITICAL user=root event=unauthorized_privilege_attempt source=192.168.1.40
+2026-12-22 09:20:00 INFO user=maqsood event=normal_logout source=known_device
+2026-12-22 09:25:00 WARNING user=guest event=account_lockout source=192.168.1.30
+2026-12-22 09:30:00 HIGH user=admin event=unusual_access_pattern source=192.168.1.20
+2026-12-22 09:35:00 INFO user=maqsood event=security_review source=known_device
