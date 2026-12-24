@@ -1,0 +1,45 @@
+DAY 30 - FINAL SOC INCIDENT INVESTIGATION REPORT
+
+Analyst: MAQSOOD KHAN
+Program: 30-Day Practical Cybersecurity Learning
+
+1. INVESTIGATION SUMMARY
+Total Events: 10
+Failed Logins: 7
+Successful Logins: 3
+
+2. ALERT FINDINGS
+
+ADMIN
+IP: 192.168.1.20
+Failed: 3
+Successful: 1
+Finding: Repeated failures followed by success.
+
+BACKUP
+IP: 192.168.1.60
+Failed: 2
+Successful: 0
+Finding: Multiple failed login attempts.
+
+3. OTHER OBSERVATIONS
+guest: 1 failed, 1 successful.
+maqsood: 1 successful.
+root: 1 failed.
+
+4. INCIDENT PRIORITY
+Priority: MEDIUM
+
+5. RECOMMENDED ACTIONS
+- Review authentication logs.
+- Verify admin login authorization.
+- Investigate backup account failures.
+- Check account activity.
+- Escalate if additional evidence is found.
+
+6. CONCLUSION
+Two users require further investigation.
+No real security breach has been confirmed.
+All events are fictional educational samples.
+
+Prepared by: MAQSOOD KHAN

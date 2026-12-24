@@ -1,0 +1,39 @@
+DAY 29 - SOC SECURITY INCIDENT INVESTIGATION
+
+Analyst: MAQSOOD KHAN
+Project: Security Log Investigation
+
+1. INVESTIGATION SUMMARY
+Total Events: 8
+Successful Login Events: 3
+Failed Login Events: 5
+
+2. SUSPICIOUS ACTIVITY
+User: admin
+IP Address: 192.168.1.20
+Failed Attempts: 3
+Successful Attempts: 1
+
+Observation:
+Repeated failed login attempts followed by
+a successful login were detected.
+
+3. OTHER OBSERVATIONS
+guest: 1 failed, 1 successful login.
+maqsood: 1 successful login.
+root: 1 failed login.
+
+4. SEVERITY
+Priority: MEDIUM
+
+5. RECOMMENDED RESPONSE
+- Review authentication logs.
+- Verify successful login authorization.
+- Check account activity.
+- Escalate if further suspicious evidence appears.
+
+6. CONCLUSION
+This is a fictional educational investigation.
+No real security breach has been confirmed.
+
+Prepared by: MAQSOOD KHAN

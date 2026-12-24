@@ -1,0 +1,27 @@
+DAY 28 - SOC FILE ANALYSIS REPORT
+
+Analyst: MAQSOOD KHAN
+Project: Malware Analysis Fundamentals
+Analysis Type: Static File Analysis
+
+Sample File: sample_file.txt
+File Extension: .txt
+File Size: 132 bytes
+
+SHA-256:
+845e3419c0d1f0812ebc87ce4c4ea897f73e2b3d1e23790c493e914e6c94f0b4
+
+Findings:
+1. File exists successfully.
+2. File extension is TXT.
+3. File size is 132 bytes.
+4. SHA-256 hash generated successfully.
+5. Sample contains harmless educational text.
+
+Conclusion:
+This is a fictional cybersecurity training sample.
+No real malware was used or confirmed.
+Hash and metadata alone cannot determine whether
+a file is malicious.
+
+Prepared by: MAQSOOD KHAN
