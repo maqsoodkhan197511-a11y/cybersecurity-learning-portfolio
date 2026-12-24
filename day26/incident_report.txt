@@ -1,0 +1,36 @@
+DAY 26 - SOC INCIDENT PRIORITIZATION REPORT
+
+Prepared by: MAQSOOD KHAN
+Date: 24 December 2026
+
+Total Incidents: 8
+
+CRITICAL: 2
+HIGH: 2
+MEDIUM: 2
+LOW: 2
+
+KEY FINDINGS:
+
+1. Root privilege attempt detected.
+2. Suspicious admin login identified.
+3. Unusual network activity observed.
+4. Ransomware alert simulation identified.
+
+RESPONSE PRIORITIES:
+
+CRITICAL: Immediate response and escalation.
+HIGH: Urgent investigation.
+MEDIUM: Investigate and monitor.
+LOW: Routine monitoring.
+
+Overall Assessment:
+Two critical incidents require immediate
+attention in this simulated exercise.
+
+Note:
+Educational exercise using fictional incidents.
+No real security breach is confirmed.
+
+Prepared by: MAQSOOD KHAN
+SOC Analyst Learning Portfolio

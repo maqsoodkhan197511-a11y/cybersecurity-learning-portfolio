@@ -1,0 +1,8 @@
+INC001 | CRITICAL | root_privilege_attempt | Server
+INC002 | HIGH | suspicious_admin_login | Database
+INC003 | MEDIUM | repeated_failed_logins | User Account
+INC004 | LOW | normal_password_expiry | User Account
+INC005 | HIGH | unusual_network_activity | Network
+INC006 | CRITICAL | ransomware_alert_simulation | Workstation
+INC007 | MEDIUM | account_lockout | User Account
+INC008 | LOW | routine_security_update | Server
