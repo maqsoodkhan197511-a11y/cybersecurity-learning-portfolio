@@ -1,0 +1,33 @@
+DAY 27 - SOC IOC ANALYSIS REPORT
+
+Prepared by: MAQSOOD KHAN
+Date: 24 December 2026
+
+Total Indicators: 8
+
+IP Indicators: 3
+DOMAIN Indicators: 3
+HASH Indicators: 2
+
+KEY FINDINGS:
+
+1. Three sample IP indicators identified.
+2. Three sample domain indicators identified.
+3. Two sample file hashes identified.
+4. All indicators processed successfully.
+
+INVESTIGATION NOTES:
+
+IP: Review network activity and login records.
+DOMAIN: Check domain reputation using approved tools.
+HASH: Compare file hashes with trusted threat intelligence sources.
+
+Overall Assessment:
+Eight educational indicators successfully analyzed.
+
+Note:
+All indicators are fictional training examples.
+No real malicious activity is confirmed.
+
+Prepared by: MAQSOOD KHAN
+SOC Analyst Learning Portfolio

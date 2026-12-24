@@ -1,0 +1,8 @@
+IOC001 | IP | 192.0.2.25 | Suspicious login source
+IOC002 | IP | 198.51.100.40 | Unusual network activity
+IOC003 | DOMAIN | example-threat.test | Suspicious domain simulation
+IOC004 | DOMAIN | malware-demo.test | Malware domain simulation
+IOC005 | HASH | aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | Unknown file hash
+IOC006 | HASH | bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb | Suspicious file hash
+IOC007 | IP | 203.0.113.15 | Repeated connection attempts
+IOC008 | DOMAIN | phishing-demo.test | Phishing domain simulation
